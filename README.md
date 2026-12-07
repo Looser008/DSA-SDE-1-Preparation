@@ -68,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2042-check-if-numbers-are-ascending-in-a-sentence](https://github.com/ashu-dev199/DSA-SDE-1-Preparation/tree/master/2042-check-if-numbers-are-ascending-in-a-sentence) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/ashu-dev199/DSA-SDE-1-Preparation/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [3498-reverse-degree-of-a-string](https://github.com/ashu-dev199/DSA-SDE-1-Preparation/tree/master/3498-reverse-degree-of-a-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/ashu-dev199/DSA-SDE-1-Preparation/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Two Pointers
 |  |
 | ------- |
@@ -98,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/ashu-dev199/DSA-SDE-1-Preparation/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3304-find-the-k-th-character-in-string-game-i](https://github.com/ashu-dev199/DSA-SDE-1-Preparation/tree/master/3304-find-the-k-th-character-in-string-game-i) |
 | [3498-reverse-degree-of-a-string](https://github.com/ashu-dev199/DSA-SDE-1-Preparation/tree/master/3498-reverse-degree-of-a-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/ashu-dev199/DSA-SDE-1-Preparation/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Queue
 |  |
 | ------- |
@@ -111,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0145-binary-tree-postorder-traversal](https://github.com/ashu-dev199/DSA-SDE-1-Preparation/tree/master/0145-binary-tree-postorder-traversal) |
 | [1021-remove-outermost-parentheses](https://github.com/ashu-dev199/DSA-SDE-1-Preparation/tree/master/1021-remove-outermost-parentheses) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/ashu-dev199/DSA-SDE-1-Preparation/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/ashu-dev199/DSA-SDE-1-Preparation/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Tree
 |  |
 | ------- |
