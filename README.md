@@ -243,6 +243,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/ashu-dev199/DSA-SDE-1-Preparation/tree/master/0278-first-bad-version) |
 | [0540-single-element-in-a-sorted-array](https://github.com/ashu-dev199/DSA-SDE-1-Preparation/tree/master/0540-single-element-in-a-sorted-array) |
 ## Binary Lifting
 |  |
@@ -256,4 +257,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2053-kth-distinct-string-in-an-array](https://github.com/ashu-dev199/DSA-SDE-1-Preparation/tree/master/2053-kth-distinct-string-in-an-array) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/ashu-dev199/DSA-SDE-1-Preparation/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
